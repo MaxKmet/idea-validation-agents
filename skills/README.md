@@ -46,3 +46,4 @@ Skills communicate state through `memory/`. The orchestrator (Claude / Codex / C
 | `decision-memo` | Write human-readable decision brief | `memory/ideas/<slug>/decision_memo.md` |
 | `weakness-detection` | Identify weak dimensions | `memory/ideas/<slug>/weaknesses.json` |
 | `trend-analysis` | Analyze market trends | `memory/market_insights/<niche>-<platform>-<YYYY>-<MM>.md` |
+| `primary-field-verification` | Verify demand and WTP via Flashpoint MCP | `memory/ideas/<slug>/field_verification.json` |
